@@ -1,0 +1,664 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Plincesss BILLA🌸</title>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Nunito:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{margin:0;padding:0;box-sizing:border-box;}
+:root{
+  --pk1:#fce4ec;--pk2:#f8bbd0;--pk3:#f48fb1;--pk4:#e91e8c;--pk5:#880e4f;
+  --gold:#f9a825;--white:#fff;
+}
+body{
+  font-family:'Nunito',sans-serif;
+  background:linear-gradient(160deg,#fce4ec 0%,#f8bbd0 45%,#f48fb1 100%);
+  min-height:100vh;
+  overflow-x:hidden;
+  display:flex;flex-direction:column;align-items:center;justify-content:center;
+  padding:16px;
+  position:relative;
+}
+
+/* 🎈 KREASI: BALON PINK MENGAPUNG 🎈 */
+.balloons-container {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  pointer-events: none; z-index: 1; overflow: hidden;
+}
+.balloon {
+  position: absolute; bottom: -100px;
+  width: 45px; height: 55px;
+  background: rgba(255, 255, 255, 0.4);
+  border-radius: 50% 50% 50% 50% / 40% 40% 60% 60%;
+  box-shadow: inset -5px -5px 15px rgba(233, 30, 140, 0.3);
+  animation: floatUp 12s infinite ease-in;
+}
+.balloon::before {
+  content: ''; position: absolute;
+  bottom: -8px; left: 50%; transform: translateX(-50%);
+  border-left: 5px solid transparent; border-right: 5px solid transparent;
+  border-bottom: 8px solid rgba(255, 255, 255, 0.4);
+}
+.balloon::after {
+  content: ''; position: absolute;
+  bottom: -40px; left: 50%; transform: translateX(-50%);
+  width: 1px; height: 35px; background: rgba(255, 255, 255, 0.3);
+}
+.balloon:nth-child(1) { left: 10%; animation-duration: 10s; animation-delay: 0s; background: rgba(248, 187, 208, 0.6); }
+.balloon:nth-child(2) { left: 30%; animation-duration: 14s; animation-delay: 2s; background: rgba(244, 143, 177, 0.6); }
+.balloon:nth-child(3) { left: 50%; animation-duration: 11s; animation-delay: 5s; background: rgba(252, 228, 236, 0.6); }
+.balloon:nth-child(4) { left: 70%; animation-duration: 13s; animation-delay: 1s; background: rgba(233, 30, 140, 0.4); }
+.balloon:nth-child(5) { left: 90%; animation-duration: 15s; animation-delay: 4s; background: rgba(248, 187, 208, 0.6); }
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(-5deg); opacity: 0; }
+  10% { opacity: 1; }
+  50% { transform: translateY(-50vh) rotate(5deg); }
+  100% { transform: translateY(-110vh) rotate(-5deg); opacity: 0; }
+}
+
+#particles-canvas{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:2;}
+
+/* START SCREEN */
+#start-screen {
+  position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+  background: linear-gradient(160deg, #fce4ec 0%, #f8bbd0 45%, #f48fb1 100%);
+  z-index: 9999; display: flex; flex-direction: column;
+  align-items: center; justify-content: center;
+  transition: opacity 0.8s ease;
+}
+.start-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 24px; color: #880e4f; margin-bottom: 25px;
+  text-align: center; font-style: italic;
+  padding: 0 20px;
+}
+.start-btn {
+  background: linear-gradient(135deg, #f06292, #e91e8c);
+  color: white; border: none; border-radius: 50px;
+  padding: 15px 35px; font-family: 'Nunito', sans-serif;
+  font-size: 18px; font-weight: 700; cursor: pointer;
+  box-shadow: 0 10px 25px rgba(233,30,140,0.4);
+  animation: pulse 1.5s infinite; transition: transform 0.2s;
+}
+.start-btn:hover { transform: scale(1.05); }
+@keyframes pulse {
+  0% { box-shadow: 0 0 0 0 rgba(233,30,140,0.5); }
+  70% { box-shadow: 0 0 0 20px rgba(233,30,140,0); }
+  100% { box-shadow: 0 0 0 0 rgba(233,30,140,0); }
+}
+
+/* CARD */
+.main-card{
+  width:100%;max-width:640px;
+  background:rgba(255,255,255,0.95);
+  border-radius:30px;
+  /* ✨ KREASI SHADOW GLOW PINK ✨ */
+  box-shadow:0 25px 70px rgba(233,30,140,0.4), 0 0 30px rgba(244,143,177,0.5);
+  overflow:hidden;
+  position:relative;z-index:10;
+}
+
+/* HEADER */
+.card-header{
+  background:linear-gradient(135deg,#f06292,#e91e8c,#ad1457);
+  padding:30px 24px 22px;
+  text-align:center;position:relative;overflow:hidden;
+}
+.card-header::before{content:'';position:absolute;top:-60px;right:-60px;width:220px;height:220px;background:rgba(255,255,255,0.08);border-radius:50%;}
+.card-header::after{content:'';position:absolute;bottom:-70px;left:-50px;width:200px;height:200px;background:rgba(255,255,255,0.06);border-radius:50%;}
+.hb-label{font-size:12px;color:rgba(255,255,255,0.8);letter-spacing:3px;text-transform:uppercase;position:relative;z-index:1;margin-bottom:6px;}
+.card-header h1{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(20px,5vw,30px);
+  color:white;
+  text-shadow:0 2px 12px rgba(0,0,0,0.2);
+  position:relative;z-index:1;line-height:1.3;
+}
+/* ✨ KREASI  ANIMASI NAMA BERSINAR ✨ */
+.card-header h1 span{
+  font-style:italic;
+  display: inline-block;
+  animation: textGlow 2s ease-in-out infinite alternate;
+}
+@keyframes textGlow {
+  from { text-shadow: 0 0 5px #fff, 0 0 10px #fff, 0 0 15px #f48fb1; }
+  to { text-shadow: 0 0 10px #fff, 0 0 20px #f8bbd0, 0 0 30px #e91e8c; }
+}
+
+.header-deco{font-size:22px;margin-top:8px;position:relative;z-index:1;letter-spacing:4px;}
+
+/* SLIDESHOW */
+.slideshow-wrap{background:#fce4ec;position:relative;}
+.slide-track{display:flex;transition:transform 0.65s cubic-bezier(0.4,0,0.2,1);}
+.slide{min-width:100%;display:flex;align-items:center;justify-content:center;}
+.slide-inner{width:100%;padding:24px 20px 16px;display:flex;flex-direction:column;align-items:center;gap:14px;}
+
+/* PHOTO FRAMES - DENGAN EFEK  */
+.frame-circle, .frame-rect, .frame-sq {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+.frame-circle:hover, .frame-rect:hover, .frame-sq:hover {
+  transform: scale(1.05) translateY(-5px);
+  box-shadow: 0 15px 45px rgba(233,30,140,0.6);
+  animation-play-state: paused;
+}
+
+.frame-circle{
+  width:190px;height:190px;
+  border-radius:50%;
+  background:linear-gradient(135deg,#f48fb1,#e91e8c,#ad1457);
+  padding:5px;
+  box-shadow:0 10px 35px rgba(233,30,140,0.4);
+  animation:floatMe 3.5s ease-in-out infinite;
+  flex-shrink:0;
+}
+.frame-circle img{width:100%;height:100%;border-radius:50%;object-fit:cover;border:4px solid white;display:block;}
+
+.frame-rect{
+  width:270px;height:190px;
+  border-radius:20px;
+  background:linear-gradient(135deg,#f48fb1,#e91e8c,#ad1457);
+  padding:5px;
+  box-shadow:0 10px 35px rgba(233,30,140,0.4);
+  animation:floatMe 3.5s ease-in-out infinite;
+  animation-delay:0.4s;
+  flex-shrink:0;
+}
+.frame-rect img{width:100%;height:100%;border-radius:16px;object-fit:cover;border:4px solid white;display:block;}
+
+.frame-sq{
+  width:200px;height:200px;
+  border-radius:24px;
+  background:linear-gradient(135deg,#f48fb1,#e91e8c,#ad1457);
+  padding:5px;
+  box-shadow:0 10px 35px rgba(233,30,140,0.4);
+  animation:floatMe 3.5s ease-in-out infinite;
+  animation-delay:0.2s;
+  flex-shrink:0;
+}
+.frame-sq img{width:100%;height:100%;border-radius:20px;object-fit:cover;border:4px solid white;display:block;}
+
+img.photo-img{background:linear-gradient(135deg,#fce4ec,#f8bbd0);}
+
+.slide-num{
+  font-size:11px;color:#f48fb1;letter-spacing:2px;text-transform:uppercase;
+  background:rgba(244,143,177,0.15);border-radius:20px;padding:4px 12px;
+}
+.slide-caption{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(14px,3.5vw,17px);
+  color:#880e4f;text-align:center;font-style:italic;
+  line-height:1.5;padding:0 8px;
+}
+.slide-msg{
+  font-size:13.5px;color:#ad1457;text-align:center;line-height:1.75;
+  padding:12px 16px;
+  background:rgba(255,255,255,0.7);
+  border-radius:14px;border-left:3px solid #f48fb1;
+  width:100%;
+}
+
+/* SLIDE NAV */
+.slide-nav{
+  display:flex;align-items:center;justify-content:center;gap:14px;
+  padding:10px 20px 16px;background:white;
+}
+.slide-btn{
+  width:42px;height:42px;border-radius:50%;
+  border:2px solid #f48fb1;background:white;color:#e91e8c;
+  font-size:16px;cursor:pointer;
+  display:flex;align-items:center;justify-content:center;
+  transition:all 0.2s;box-shadow:0 2px 10px rgba(233,30,140,0.15);
+}
+.slide-btn:hover{background:#e91e8c;color:white;transform:scale(1.1);}
+.dots{display:flex;gap:7px;}
+.dot{width:9px;height:9px;border-radius:50%;background:#f8bbd0;cursor:pointer;transition:all 0.3s;}
+.dot.active{background:#e91e8c;transform:scale(1.35); box-shadow: 0 0 8px #f48fb1;}
+
+/* BODY SECTION */
+.card-body{padding:20px 24px 14px;background:white;}
+
+.birthday-msg{
+  background:linear-gradient(135deg,#fff0f7,#fce4ec);
+  border-radius:18px;padding:18px 20px;margin-bottom:14px;
+  border:1px solid #f8bbd0;
+  text-align:center;
+}
+.birthday-msg .main-quote{
+  font-family:'Playfair Display',serif;
+  font-size:clamp(13px,3vw,15px);
+  color:#880e4f;line-height:1.8;font-style:italic;
+}
+.birthday-msg .from{
+  margin-top:10px;font-size:12px;color:#f48fb1;letter-spacing:1px;text-transform:uppercase;
+}
+
+.funny-box{
+  background:linear-gradient(135deg,#fce4ec,#fdf0f5);
+  border-radius:16px;padding:14px 18px;margin-bottom:14px;
+  border:1px dashed #f48fb1;
+  font-size:13.5px;color:#880e4f;line-height:1.75;text-align:center;
+}
+
+/* BUTTONS */
+.btn-row{display:flex;gap:12px;margin-bottom:16px;flex-wrap:wrap;}
+.btn{
+  flex:1;min-width:130px;
+  padding:13px 16px;border:none;border-radius:50px;
+  font-family:'Nunito',sans-serif;font-size:13.5px;font-weight:700;
+  cursor:pointer;transition:all 0.25s;
+  display:flex;align-items:center;justify-content:center;gap:7px;
+}
+.btn-music{
+  background:linear-gradient(135deg,#f06292,#e91e8c);
+  color:white;box-shadow:0 4px 16px rgba(233,30,140,0.4);
+}
+.btn-music:hover{transform:translateY(-2px);box-shadow:0 7px 22px rgba(233,30,140,0.5);}
+.btn-gift{
+  background:white;color:#e91e8c;
+  border:2px solid #f48fb1;box-shadow:0 4px 14px rgba(244,143,177,0.25);
+}
+.btn-gift:hover{background:#fce4ec;transform:translateY(-2px);}
+
+/* MUSIC BARS */
+.bars{display:inline-flex;gap:3px;align-items:flex-end;height:15px;}
+.bars span{width:3px;background:currentColor;border-radius:2px;display:block;animation:barBounce 0.7s ease infinite;}
+.bars span:nth-child(1){height:7px;animation-delay:0s;}
+.bars span:nth-child(2){height:13px;animation-delay:0.15s;}
+.bars span:nth-child(3){height:5px;animation-delay:0.3s;}
+.bars span:nth-child(4){height:11px;animation-delay:0.1s;}
+.bars.paused span{animation-play-state:paused;}
+
+/* GIFT MODAL */
+.modal-overlay{
+  position:fixed;top:0;left:0;right:0;bottom:0;
+  background:rgba(136,14,79,0.65);
+  display:none;align-items:center;justify-content:center;
+  z-index:2000;backdrop-filter:blur(6px);padding:20px;
+}
+.modal-overlay.open{display:flex;}
+.gift-modal{
+  background:white;border-radius:28px;
+  padding:36px 28px 28px;
+  max-width:400px;width:100%;text-align:center;
+  box-shadow:0 30px 80px rgba(136,14,79,0.4);
+  animation:popIn 0.5s cubic-bezier(0.34,1.56,0.64,1);
+  position:relative;overflow:hidden;
+}
+.gift-modal::before{
+  content:'';position:absolute;top:0;left:0;right:0;height:7px;
+  background:linear-gradient(90deg,#f48fb1,#e91e8c,#f48fb1,#e91e8c);
+}
+.gift-box-big{font-size:75px;display:block;animation:bounce 0.9s ease infinite alternate;cursor:pointer;margin-bottom:6px;}
+.gift-hint{font-size:13px;color:#f48fb1;margin-bottom:4px;}
+.gift-reveal{display:none;}
+.gift-reveal.show{display:block;animation:fadeUp 0.6s ease;}
+.gift-deco{font-size:36px;margin-bottom:8px;letter-spacing:6px;}
+.gift-title{font-family:'Playfair Display',serif;font-size:22px;color:#e91e8c;font-style:italic;margin-bottom:12px;}
+.gift-content{
+  background:linear-gradient(135deg,#fff0f7,#fce4ec);
+  border-radius:16px;padding:16px 18px;margin-bottom:14px;
+  font-size:13.5px;color:#4a0022;line-height:1.85;
+  border:1px dashed #f48fb1;
+}
+.btn-close{
+  background:linear-gradient(135deg,#f06292,#e91e8c);color:white;
+  border:none;border-radius:50px;padding:12px 28px;
+  font-family:'Nunito',sans-serif;font-size:14px;font-weight:700;
+  cursor:pointer;transition:all 0.2s;
+  box-shadow:0 4px 15px rgba(233,30,140,0.35);
+}
+.btn-close:hover{transform:scale(1.05);}
+
+.footer-note{text-align:center;font-size:11.5px;color:#f48fb1;padding:4px 0 16px;letter-spacing:0.5px;}
+
+/* ANIMATIONS */
+@keyframes floatMe{0%,100%{transform:translateY(0) rotate(-1.5deg);}50%{transform:translateY(-9px) rotate(1.5deg);}}
+@keyframes popIn{from{opacity:0;transform:scale(0.4) rotate(-8deg);}to{opacity:1;transform:scale(1) rotate(0);}}
+@keyframes fadeUp{from{opacity:0;transform:translateY(18px);}to{opacity:1;transform:translateY(0);}}
+@keyframes bounce{from{transform:translateY(0) scale(1);}to{transform:translateY(-12px) scale(1.06);}}
+@keyframes barBounce{0%,100%{transform:scaleY(1);}50%{transform:scaleY(0.3);}}
+@keyframes confettiFall{from{transform:translateY(0) rotate(0deg);opacity:1;}to{transform:translateY(-250px) rotate(540deg);opacity:0;}}
+
+@media(max-width:480px){
+  .frame-circle{width:160px;height:160px;}
+  .frame-rect{width:230px;height:165px;}
+  .frame-sq{width:170px;height:170px;}
+  .btn-row{flex-direction:column;}
+}
+</style>
+</head>
+<body>
+
+<!-- 🎵 AUDIO PLAYER DIUPDATE: PRIORITAS Beautiful in whiteOn7.mp3 -->
+<audio id="bg-music" loop>
+  <!-- Pastikan file Beautiful in whiteOn.mp3 ada di folder yang sama dengan file HTML ini -->
+  <source src="Beautiful in white.mp3" type="audio/mpeg">
+  <!-- Fallback jika sempurna.mp3 tidak ditemukan, akan memutar link GDrive lama -->
+  <source src="https://drive.google.com/uc?export=download&id=1QpAttxIesRdZHLm5tPPy2s5tVQbSPKe9" type="audio/mpeg">
+</audio>
+
+<!-- 🎈 BALON PINK MENGAPUNG) -->
+<div class="balloons-container">
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+  <div class="balloon"></div>
+</div>
+
+<!-- LAYAR PEMBUKA -->
+<div id="start-screen">
+  <h2 class="start-title">Ada pesan spesial buat BILLA... 🌸</h2>
+  <button class="start-btn" onclick="startApp()">Buka Surat 💌</button>
+</div>
+
+<canvas id="particles-canvas"></canvas>
+
+<div class="main-card">
+
+  <!-- HEADER -->
+  <div class="card-header">
+    <p class="hb-label">🎂 Happy Birthday yaww Plincesss🎂</p>
+    <h1>🌸 <span>Plincesss BILLA</span> 🌸</h1>
+    <div class="header-deco">💗 🌺 💖 🌸 💗</div>
+  </div>
+
+  <!-- SLIDESHOW -->
+  <div class="slideshow-wrap">
+    <div class="slide-track" id="slideTrack">
+      <!-- SLIDE 1 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 1 / 8 ✨</p>
+          <div class="frame-circle">
+            <img class="photo-img" src="https://i.imgur.com/iCb4vlE.jpeg" alt="BILLA 1" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)';this.alt='💗'">
+          </div>
+          <p class="slide-caption">"Happy birthday to the only notification<br>I actually want to see every day 💌"</p>
+          <p class="slide-msg">Hari ini hari kamu, BILLA! Semoga semua yang kamu impikan segera jadi nyata. You deserve the world! 🌸</p>
+        </div>
+      </div>
+      <!-- SLIDE 2 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 2 / 8 ✨</p>
+          <div class="frame-rect">
+            <img class="photo-img" src="https://i.imgur.com/0zmiu80.jpeg" alt="BILLA" 2" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">"Cantiknya nggak ada abisnya 🌺"</p>
+          <p class="slide-msg">Bukan cuma cantik di luar, tapi hati kamu juga indah banget. Itu yang bikin kamu spesial! 💕</p>
+        </div>
+      </div>
+      <!-- SLIDE 3 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 3 / 8 ✨</p>
+          <div class="frame-sq">
+            <img class="photo-img" src="https://i.imgur.com/uGHUxbk.jpeg" alt="BILLA 3" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">" ✨ tetap pakai hijab lutcuu muu ituu yaaww"</p>
+          <p class="slide-msg">Kamu itu aura-nya selalu bikin orang di sekitar kamu bahagia. Never change, BILLA! 🌸</p>
+        </div>
+      </div>
+      <!-- SLIDE 4 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 4 / 8 ✨</p>
+          <div class="frame-circle">
+            <img class="photo-img" src="https://i.imgur.com/gPSKOaf.jpeg" alt="BILLA 4" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">"Plincess yang sesungguhnya 👑💗"</p>
+          <p class="slide-msg">Di umur yang baru ini, semoga semua pintu kebaikan terbuka lebar-lebar buat kamu! 🎀</p>
+        </div>
+      </div>
+      <!-- SLIDE 5 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 5 / 8 ✨</p>
+          <div class="frame-rect">
+            <img class="photo-img" src="https://i.imgur.com/fJ3PqyJ.jpeg" alt="BILLA 5" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">"Logikapun dibuat tak berdaya oleh senyum sederhana, bahkan bumipun lupa cara berotasi ketika senyumu berseri"🍭🌸"</p>
+          <p class="slide-msg">Jangan pernah berhenti senyum ya! Kamu nggak tau betapa banyak orang yang terasa lebih baik karena senyummu. 💖</p>
+        </div>
+      </div>
+      <!-- SLIDE 6 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 6 / 8 ✨</p>
+          <div class="frame-sq">
+            <img class="photo-img" src="https://i.imgur.com/fJ3PqyJ.jpeg" alt="BILLA 6" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">"Luar biasa dalam segala hal 💫"</p>
+          <p class="slide-msg">Setiap hal yang kamu lakuin selalu bisa bikin orang kagum. Tetap bersinar ya BILLA! ✨🌺</p>
+        </div>
+      </div>
+      <!-- SLIDE 7 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 7 / 8 ✨</p>
+          <div class="frame-circle">
+            <img class="photo-img" src="https://i.imgur.com/Xic3PI8.jpeg" alt="BILLA 7" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">"The most iconic version of you 🦋💗"</p>
+          <p class="slide-msg">Kamu udah sejauh ini, dan masih banyak hal indah yang nunggu di depan. Proud of you! 🥹💕</p>
+        </div>
+      </div>
+      <!-- SLIDE 8 -->
+      <div class="slide">
+        <div class="slide-inner">
+          <p class="slide-num">✨ 8 / 8 ✨</p>
+          <div class="frame-rect">
+            <img class="photo-img" src="https://i.imgur.com/CTVyNjp.jpeg" alt="BILLA 8" onerror="this.style.background='linear-gradient(135deg,#fce4ec,#f8bbd0)'">
+          </div>
+          <p class="slide-caption">"Happy birthday, Plincesss 🎂👑"</p>
+          <p class="slide-msg">Semoga panjang umur, sehat selalu, bahagia terus, dan semua impianmu tercapai satu per satu. Love you! 💗🌸</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- SLIDE NAV -->
+  <div class="slide-nav">
+    <button class="slide-btn" onclick="prevSlide()">&#8592;</button>
+    <div class="dots" id="dotsWrap"></div>
+    <button class="slide-btn" onclick="nextSlide()">&#8594;</button>
+  </div>
+
+  <!-- BODY -->
+  <div class="card-body">
+    <div class="birthday-msg">
+      <p class="main-quote">
+        "<br><br>
+        Semoga hari ulang tahunmu seindah dirimu,<br>
+        dan tahun ini jadi tahun terbaik yang pernah kamu jalani. 🌸✨
+      </p>
+      <p class="from">— "FROM prmdya" 💗</p>
+    </div>
+    <div class="funny-box">
+      🎋happy birthday sayangggkuuu semogaa segala keinginan kamu dii tahunn inii bisaaa tercapaii yaaa, semangat yaaa akuu selalu adaa buatt support kamuu teruss🤍? <br>
+        🧚🏻‍♂️semoga tahun ini membawakanmu semua yang selama ini kamu impikan.<br><br>  🎂kadang heran sm orang orang yg bisa kepikiran gombal, sedangkan dipikiran aku cuma kamu
+    </div>
+    <div class="btn-row">
+      <button class="btn btn-music" id="musicBtn" onclick="toggleMusic()">
+        
+        <span class="bars paused" id="musicBars"><span></span><span></span><span></span><span></span></span>
+      </button>
+      <button class="btn btn-gift" onclick="openGift()">
+        🎁 Buka Hadiah!
+      </button>
+    </div>
+    <p class="footer-note">🌸 Geser foto untuk lihat semua momen spesialmu 🌸</p>
+  </div>
+</div>
+
+<!-- GIFT MODAL -->
+<div class="modal-overlay" id="giftModal">
+  <div class="gift-modal">
+    <div id="giftBoxArea">
+      <span class="gift-box-big" onclick="revealGift()">🎁</span>
+      <p class="gift-hint">Klik kado untuk membuka kejutan! 💕</p>
+    </div>
+    <div class="gift-reveal" id="giftReveal">
+      <div class="gift-deco">🎊 💖 🎀 ✨ 🎉</div>
+      <h2 class="gift-title">Happy Birthday 🎂</h2>
+      <div class="gift-content">
+        🌸 <strong>Untuk Plincesss BILLA...</strong><br><br>
+         💌<br><br>
+         celamattt ulang tahun sayangggku cintakuuu
+semoga dengan bertambah nya usia kamu, kamu selalu jadi pribadi yang lebih baik lagi dari hari ke hari, lebih dewasa dari sebelumnya yaaa,semoga selalu di berikan kesehatan, baik fisik maupun mental nya, di lancarkan rezekinya, di permudah semua urusan nya, dan di kuatkan di setiap proses yg sedang kamu jalani, makaciii udah hadir di hidup akuuuu, makaciii atas cintanya yaaa, perhatiannyaa, dan kesabaran yang kamu kasih, makaciii udah menjadi sosok yang tetap sama dari awal sampe sekarang, yang selalu berusaha bertahan dan berjuang walaupun cape dan lelah. 
+semoga semua tujuan dan impian kamu bisa tercapai satu persatu, jangan pernah menyerah yaaaa, karna lelah itu wajar tapi berhenti bukan solusi nya, tetap jadi orng baik meskipun dunia kadang tidak selalu baik. 
+inget sejauh apapun jarak dan sesibuk apapun keadaan aku selalu ada disini mendoakan kamuuu, mendukung setiap langkah dan usaha kamuu, tetap jaga diri dan jaga kepercayaan yg kita punya.
+sekali lagi happy birthday yaaa sayangggkuuu🫶🏻🌺<br><br>
+        Terima kasih sudah jadi kamu — the most iconic, the most glowing, the most . 💗👑
+      </div>
+      <button class="btn-close" onclick="closeGift()">🌸 Thank you! 🌸</button>
+    </div>
+  </div>
+</div>
+
+<script>
+// ══════════════════════════════
+// PARTICLES
+// ══════════════════════════════
+const canvas=document.getElementById('particles-canvas');
+const ctx=canvas.getContext('2d');
+function resizeC(){canvas.width=window.innerWidth;canvas.height=window.innerHeight;}
+resizeC();window.addEventListener('resize',resizeC);
+const syms=['🌸','🌺','🌷','💗','💖','💕','💝','🌸','🌺','💓','🎀','🌸','💗','🌸'];
+const parts=[];
+class P{
+  constructor(){this.reset(true);}
+  reset(init=false){
+    this.x=Math.random()*canvas.width;
+    this.y=init?Math.random()*canvas.height:-40;
+    this.size=13+Math.random()*18;
+    this.speed=0.7+Math.random()*1.4;
+    this.sym=syms[Math.floor(Math.random()*syms.length)];
+    this.op=0.45+Math.random()*0.5;
+    this.swing=(Math.random()-0.5)*2.5;
+    this.swingSpd=0.008+Math.random()*0.02;
+    this.ang=Math.random()*Math.PI*2;
+  }
+  update(){
+    this.y+=this.speed;this.ang+=this.swingSpd;
+    this.x+=Math.sin(this.ang)*this.swing;
+    if(this.y>canvas.height+50)this.reset();
+  }
+  draw(){
+    ctx.save();ctx.globalAlpha=this.op;
+    ctx.font=`${this.size}px serif`;ctx.textAlign='center';
+    ctx.fillText(this.sym,this.x,this.y);ctx.restore();
+  }
+}
+for(let i=0;i<45;i++)parts.push(new P());
+function anim(){ctx.clearRect(0,0,canvas.width,canvas.height);parts.forEach(p=>{p.update();p.draw();});requestAnimationFrame(anim);}
+anim();
+
+// ══════════════════════════════
+// SLIDESHOW
+// ══════════════════════════════
+let cur=0;const total=8;let autoT;
+const dotsWrap=document.getElementById('dotsWrap');
+for(let i=0;i<total;i++){
+  const d=document.createElement('div');
+  d.className='dot'+(i===0?' active':'');
+  d.onclick=()=>goTo(i);
+  dotsWrap.appendChild(d);
+}
+function goTo(n){
+  cur=(n+total)%total;
+  document.getElementById('slideTrack').style.transform=`translateX(-${cur*100}%)`;
+  document.querySelectorAll('.dot').forEach((d,i)=>d.classList.toggle('active',i===cur));
+}
+function nextSlide(){goTo(cur+1);resetAuto();}
+function prevSlide(){goTo(cur-1);resetAuto();}
+function resetAuto(){clearInterval(autoT);autoT=setInterval(()=>goTo(cur+1),4500);}
+resetAuto();
+
+// ══════════════════════════════
+// MUSIC
+// ══════════════════════════════
+const bgMusic = document.getElementById('bg-music');
+let isPlaying = false;
+
+function startApp() {
+  const startScreen = document.getElementById('start-screen');
+  startScreen.style.opacity = '0';
+  setTimeout(() => { startScreen.style.display = 'none'; }, 800);
+
+  // Play musik saat tombol diklik
+  bgMusic.play().then(() => {
+    isPlaying = true;
+    updateMusicBtn();
+  }).catch(err => {
+    console.log("Audio play failed:", err);
+  });
+}
+
+function toggleMusic() {
+  if (isPlaying) {
+    bgMusic.pause();
+    isPlaying = false;
+  } else {
+    bgMusic.play();
+    isPlaying = true;
+  }
+  updateMusicBtn();
+}
+
+function updateMusicBtn() {
+  const btn = document.getElementById('musicBtn');
+  const barsClass = isPlaying ? 'bars' : 'bars paused';
+  btn.innerHTML = `🎵 Beautiful in white<span class="${barsClass}" id="musicBars"><span></span><span></span><span></span><span></span></span>`;
+}
+
+// ══════════════════════════════
+// GIFT MODAL
+// ══════════════════════════════
+function openGift(){
+  document.getElementById('giftModal').classList.add('open');
+  document.getElementById('giftReveal').classList.remove('show');
+  document.getElementById('giftBoxArea').style.display='block';
+}
+function closeGift(){document.getElementById('giftModal').classList.remove('open');}
+function revealGift(){
+  document.getElementById('giftBoxArea').style.display='none';
+  document.getElementById('giftReveal').classList.add('show');
+  launchConfetti();
+}
+document.getElementById('giftModal').addEventListener('click',function(e){if(e.target===this)closeGift();});
+
+function launchConfetti(){
+  const cs=['🌸','💗','✨','🎀','💖','⭐','🌺','🎊','💝','🎉'];
+  for(let i=0;i<40;i++){ // Sedikit ditambahkan agar lebih meriah
+    setTimeout(()=>{
+      const el=document.createElement('div');
+      const sym=cs[Math.floor(Math.random()*cs.length)];
+      const left=5+Math.random()*90;
+      const dur=1.2+Math.random()*1.8;
+      const size=16+Math.random()*22;
+      el.style.cssText=`position:fixed;left:${left}%;top:55%;font-size:${size}px;pointer-events:none;z-index:9999;animation:confettiFall ${dur}s ease-out forwards;`;
+      el.innerHTML=sym;
+      document.body.appendChild(el);
+      setTimeout(()=>el.remove(),dur*1000+200);
+    },i*60);
+  }
+}
+</script>
+</body>
+</html>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <title>Document</title>
+</head>
+<body>
+  
+</body>
+</html>
